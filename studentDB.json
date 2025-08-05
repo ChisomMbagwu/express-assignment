@@ -1,0 +1,38 @@
+[
+  {
+    "id": "",
+    "name": "",
+    "age": "",
+    "gender": "",
+    "role": "",
+    "isMarried": ""
+  },
+  {
+    "id": "a16b144b-cc87-454e-a83c-bead98bd3873",
+    "name": "Favour Johnson",
+    "role": "tutor",
+    "gender": "female",
+    "age": 10
+  },
+  {
+    "id": "32764785-5140-4839-acec-b715013f4ff0",
+    "name": "Lanre Alawiye",
+    "role": "student",
+    "gender": "male",
+    "age": 20
+  },
+  {
+    "id": "98ef484c-773d-4551-9390-d08e631eb03d",
+    "name": "Mr Ahmed",
+    "role": "tutor",
+    "gender": "male",
+    "age": 25
+  },
+  {
+    "id": "fe7c128a-9682-400c-9c3f-e03bafea1705",
+    "name": "Mimi Chisom",
+    "role": "tutor",
+    "gender": "female",
+    "age": 24
+  }
+]
